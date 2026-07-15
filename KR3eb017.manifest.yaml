@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3eb017/v1
 canonical_location: https://kanripo.org/bkk/KR3eb017/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 訂正太素脈秘訣
   identifiers:
@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eb017_000.yaml, hash: 'sha256:c33e4027ef15db6d5b1f5257bf002fb790f7b2df3bc3a73709c604af295fd046'}
-  - {seq: 1, filename: KR3eb017_001.yaml, hash: 'sha256:43027e5fb6c5ff12483a6c3e9b4fadde517622aeab398df36a03da2bce72d51f'}
-  - {seq: 3, filename: KR3eb017_003.yaml, hash: 'sha256:57d96b455db84274da028913848f766423fd5b0d6fadcec2c7b33ec46edd477e'}
+  - {seq: 0, filename: KR3eb017_000.yaml, hash: 'sha256:771843fc58ec856a1dced96828316d2b009dc1cb2791e2f121f3300da54cfb05'}
+  - {seq: 1, filename: KR3eb017_001.yaml, hash: 'sha256:5a0ad386f4ec38cdaf555f4737c5b0e53ad6e9ce65f442605c092a73e12ee542'}
+  - {seq: 3, filename: KR3eb017_003.yaml, hash: 'sha256:f872abdc3545da84e5e986dc96f642718e165d9129cd9ccfbb51f0c0a35ff7dc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eb017_000.markers.yaml, hash: 'sha256:f04bda1dbccb4b270a1a66196ec8f8484b152017a094829f53cf9dd53c4e1e61'}
-  - {seq: 1, role: markers, filename: assets/KR3eb017_001.markers.yaml, hash: 'sha256:add5c259bd4c6af44fb28ddcbc97c0e810e47415594bdc321a3a32af2083a1d8'}
-  - {seq: 3, role: markers, filename: assets/KR3eb017_003.markers.yaml, hash: 'sha256:600a1f9153fc4dca0be6b546a08f8b31f6db18266bf6687931a8836421702951'}
+  - {seq: 0, role: markers, filename: assets/KR3eb017_000.markers.yaml, hash: 'sha256:39495766e9f073630228c68d22157b8b97fe3dd1280623f5f33771a1582554b7'}
+  - {seq: 1, role: markers, filename: assets/KR3eb017_001.markers.yaml, hash: 'sha256:8008a1edee7e7d2859dc16d1de8c6f0472ae8676ceff6a8811af353adffc7e35'}
+  - {seq: 3, role: markers, filename: assets/KR3eb017_003.markers.yaml, hash: 'sha256:fe5f1ca1ae00ab10ca87edba9da20b67261be18c323c91dc3549e639dcd9442a'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1365,4 +1365,7 @@ table_of_contents:
   label: 靈樞經內分出節要
   type: section
   level: 2
-hash: sha256:e124e6d8733c167f866f02a66a884c785c9fee5132b82172d90510597dbe0100
+hash: sha256:302888702e40aa180ac8ed39b06a94172d2d72ba353aa19ab3bd6908a054e6b3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
