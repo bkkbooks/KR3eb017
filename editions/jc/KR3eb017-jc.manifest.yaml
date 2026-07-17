@@ -22,8 +22,8 @@ assets:
   - {seq: 3, filename: KR3eb017_003-jc.yaml, hash: 'sha256:57d96b455db84274da028913848f766423fd5b0d6fadcec2c7b33ec46edd477e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3eb017_000-jc.markers.yaml, hash: 'sha256:1a14d07865ef9e05a8fb3a716beb1872600199d841407125090a00567dd3c109'}
-  - {seq: 1, role: markers, filename: assets/KR3eb017_001-jc.markers.yaml, hash: 'sha256:6bbc5caa324e51ff9860ff636ac04596faae5365fcfa3a5317ff2dd99d9465ac'}
-  - {seq: 3, role: markers, filename: assets/KR3eb017_003-jc.markers.yaml, hash: 'sha256:28942657946ed332492d4bb74bc8bf8ca382d4140b044ee2012d534b3522441c'}
+  - {seq: 1, role: markers, filename: assets/KR3eb017_001-jc.markers.yaml, hash: 'sha256:18caaaf28f5753f8933cce570b784153fab5bdbbb4fa8f748e9865fc5774b45d'}
+  - {seq: 3, role: markers, filename: assets/KR3eb017_003-jc.markers.yaml, hash: 'sha256:1d62a36d8c906b89fcd9a217f2aeab612d498aab8ff62f3c824f2018b2f3a99b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1365,4 +1365,4 @@ table_of_contents:
   label: 靈樞經內分出節要
   type: section
   level: 2
-hash: sha256:ebaa0613391d0738ef84f1b2010368af4027a555333d8f01fe6eb2b79f58437a
+hash: sha256:bf6f0e385153f7c38da4d832b4769f9769af7dac0e3c4e2f896402bca78b309d
