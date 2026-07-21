@@ -17,11 +17,11 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eb017_000.yaml, hash: 'sha256:771843fc58ec856a1dced96828316d2b009dc1cb2791e2f121f3300da54cfb05'}
+  - {seq: 0, filename: KR3eb017_000.yaml, hash: 'sha256:6ae5bcc0be60bcf8652eb76a119d1b872c0971973f5d868f930c9f6e6f837553'}
   - {seq: 1, filename: KR3eb017_001.yaml, hash: 'sha256:5a0ad386f4ec38cdaf555f4737c5b0e53ad6e9ce65f442605c092a73e12ee542'}
   - {seq: 3, filename: KR3eb017_003.yaml, hash: 'sha256:f872abdc3545da84e5e986dc96f642718e165d9129cd9ccfbb51f0c0a35ff7dc'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eb017_000.markers.yaml, hash: 'sha256:39495766e9f073630228c68d22157b8b97fe3dd1280623f5f33771a1582554b7'}
+  - {seq: 0, role: markers, filename: assets/KR3eb017_000.markers.yaml, hash: 'sha256:95ad0a7dcbe45653481ba230ddefacf43084d8357829c61783ced9d4a3cc31ce'}
   - {seq: 1, role: markers, filename: assets/KR3eb017_001.markers.yaml, hash: 'sha256:3f442a35c71d78a531b606110349f99ab57705bb309f83de12a88c12598831e2'}
   - {seq: 3, role: markers, filename: assets/KR3eb017_003.markers.yaml, hash: 'sha256:aa282c3d2fcd007aace82d30c8e9478deb1c810edc583d240aae563f7b448942'}
 table_of_contents:
@@ -29,7 +29,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eb017_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 458
   label: 家傳太素脈秘訣序
@@ -1365,7 +1365,7 @@ table_of_contents:
   label: 靈樞經內分出節要
   type: section
   level: 2
-hash: sha256:20814655d29bbfba2a90b1a5ad92494e84f88065bd899d3380550e35479ea477
+hash: sha256:89fbdf544ece1b550b134a17e444a57f076100a0afb10095b5d1f003e18d1d94
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
